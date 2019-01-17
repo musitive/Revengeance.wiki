@@ -2,10 +2,10 @@ Welcome to the StudiousDisco wiki!
 
 ## Description
 
-Build a simple, 2D-platformer inspired by Super Mario Bros, Megaman, VVVVVV
+A simple, 2D-platformer inspired by Super Mario Bros, Megaman, VVVVVV
 
 ## Technologies
-* C# (easy to learn with a background in Java)
+* C#
 * Unity
 
 ## Key Features
@@ -21,7 +21,7 @@ The following are possible features of the end product:
 * Interact-able Objects (walls, water, etc.)
 * 8-bit inspired art style
 
-## Interesting/Interested Individuals
+## Team Members
 * Dallin Frank
 * James Wasson
 * Claire Gammon
