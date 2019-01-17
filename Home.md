@@ -1,1 +1,29 @@
 Welcome to the StudiousDisco wiki!
+
+## Description
+
+Build a simple, 2D-platformer inspired by Super Mario Bros, Megaman, VVVVVV
+
+## Technologies
+* C# (easy to learn with a background in Java)
+* Unity
+
+## Key Features
+
+The following are possible features of the end product:
+
+* Simple Enemy AI
+* Physics Systems
+* Collision Detection
+* Particles Effects
+* Status Effects (Poison, etc.)
+* Varying Weapons
+* Interact-able Objects (walls, water, etc.)
+* 8-bit inspired art style
+
+## Interesting/Interested Individuals
+* Dallin Frank
+* James Wasson
+* Claire Gammon
+* Michael Peterson
+* Lance James
