@@ -2,7 +2,8 @@ Welcome to the StudiousDisco wiki!
 
 ## Description
 
-A simple, 2D-platformer inspired by Super Mario Bros, Megaman, VVVVVV
+A simple, 2D-platformer inspired by Super Mario Bros, Megaman, VVVVVV.
+We will have a character with a sword who can learn new skills and find powerups. We currently plan to have a fantasy/sci-fi theme. Many parts of the game are still being discussed, and we are starting simple and building up.
 
 ## Technologies
 * C#
