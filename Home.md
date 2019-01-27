@@ -2,8 +2,9 @@ Welcome to the StudiousDisco wiki!
 
 ## Description
 
-A simple, 2D-platformer inspired by Super Mario Bros, Megaman, VVVVVV.
-We will have a character with a sword who can learn new skills and find powerups. We currently plan to have a fantasy/sci-fi theme. Many parts of the game are still being discussed, and we are starting simple and building up.
+A Metroidvania game inspired by classics like Metroid, Castlevania, and Megaman.  Visuals will be influenced by 8-bit games like those mentioned above as well as Super Mario Bros and VVVVVV.
+
+A knight in a fantasy world must fend off and protect his homeland from aliens who have crash landed on his/her planet.  The knight will primarily fight with a sword, and will be able to learn new skills and find powerups.
 
 ## Technologies
 * C#
@@ -11,7 +12,7 @@ We will have a character with a sword who can learn new skills and find powerups
 
 ## Key Features
 
-The following are possible features of the end product:
+Key features of the project will include:
 
 * Simple Enemy AI
 * Physics Systems
