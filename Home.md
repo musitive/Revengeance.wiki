@@ -25,6 +25,5 @@ The following are possible features of the end product:
 ## Team Members
 * Dallin Frank
 * James Wasson
-* Claire Gammon
 * Michael Peterson
 * Lance James
