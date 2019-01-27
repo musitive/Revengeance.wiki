@@ -4,7 +4,7 @@ Welcome to the StudiousDisco wiki!
 
 A Metroidvania game inspired by classics like Metroid, Castlevania, and Megaman.  Visuals will be influenced by 8-bit games like those mentioned above as well as Super Mario Bros and VVVVVV.
 
-A knight in a fantasy world must fend off and protect his homeland from aliens who have crash landed on his/her planet.  The knight will primarily fight with a sword, and will be able to learn new skills and find powerups.
+A knight in a fantasy world must fend off and protect his homeland from aliens who have crash landed on his planet.  The knight will primarily fight with a sword, and will be able to learn new skills and find powerups.
 
 ## Technologies
 * C#
