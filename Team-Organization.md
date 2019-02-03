@@ -4,8 +4,7 @@
 
 ## Description of Organization
 
-Due to the relatively small size, the team will be broken up into two sub teams: Management and Development.
-While there will be **in progress**
+The team will be broken up into two sub teams: management and development.  While all members will have to be involved in the programming of the project due to the relative small size of the team, further roles and responsibilities have been assigned to assure efficiency and clear confusion.  Management's primary goal is to ensure that the project is organized and maintained whereas development's primary goal is to carry out implementation.  Further responsibilities and communications between roles are outlined below.
 
 
 ## Roles/Responsibilities
@@ -18,9 +17,9 @@ While there will be **in progress**
 
 ### Chief Architect - _Lance James_
 * Organize project structure, including but not limited to directories, game layers, and files
+* Identify features that can be realistically implemented and formulate each feature's design
 * Create and maintain a consistent, coherent design across entire implementation
 * Determine ground rules for style guide and naming conventions
-* **in progress**
 
 ### Gameplay Director / Level Designer - _Michael Peterson_
 * Work with Project Manager to ensure designs match the overall project vision
@@ -31,6 +30,6 @@ While there will be **in progress**
 
 ### Quality Assurance / Lead Developer - _James Wasson_
 * Review pull requests as they come, verifying code works and conforms to style
-* Responsible for merging different branches and resolving conflicts at the end of each phase
+* Merge different branches and resolve conflicts at the end of each phase
 * Organize Quality Assurance Testing efforts of team
 * Standardize test method conventions, including testing framework, black box testing, white box testing, and naming conventions
