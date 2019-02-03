@@ -23,10 +23,11 @@ While there will be **in progress**
 * **in progress**
 
 ### Gameplay Director / Level Designer - _Michael Peterson_
-* **in progress**
-* Level design (enemies, obstacles, puzzles, music)
-* Enemy design (stats, attacks, movement)
-* Player design (controls, stats, attacks, movement, abilities)
+* Work with Project Manager to ensure designs match the overall project vision
+* Conceptualize and implement:
+    * Level design (enemies, obstacles, puzzles, music)
+    * Enemy design (stats, attacks, movement)
+    * Player design (controls, stats, attacks, movement, abilities)
 
 ### Quality Assurance / Lead Developer - _James Wasson_
 * Review pull requests as they come, verifying code works and conforms to style
