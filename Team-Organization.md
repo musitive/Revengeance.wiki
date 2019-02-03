@@ -5,7 +5,7 @@
 ## Description of Organization
 
 Due to the relatively small size, the team will be broken up into two sub teams: Management and Development.
-While there will be <in progress>
+While there will be **in progress**
 
 
 ## Roles/Responsibilities
@@ -20,10 +20,10 @@ While there will be <in progress>
 * Organize project structure, including but not limited to directories, game layers, and files
 * Create and maintain a consistent, coherent design across entire implementation
 * Determine ground rules for style guide and naming conventions
-* <in progress>
+* **in progress**
 
 ### Gameplay Director / Level Designer - _Michael Peterson_
-* <in progress>
+* **in progress**
 * Level design (enemies, obstacles, puzzles, music)
 * Enemy design (stats, attacks, movement)
 * Player design (controls, stats, attacks, movement, abilities)
