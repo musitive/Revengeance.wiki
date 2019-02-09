@@ -1,4 +1,4 @@
-Welcome to the StudiousDisco wiki!
+Welcome to the Revengeance wiki!
 
 ## Description
 
