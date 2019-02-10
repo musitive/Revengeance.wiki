@@ -22,11 +22,14 @@ More detailed requirements listed below, with respective deadlines.
 * Player is met with title screen at boot up
 * Playable version of first level working
     * All playable character features are completed
+        * Basic movements (including jumping)
+        * Ability to lose and gain health
     * Playable character can pick up and use Power-ups
     * Collision detection
     * Enemy player interactions
     * Environment hazards
     * Puzzle elements
+    * Ability to switch between screens and levels
 * Majority of original sprites and artwork inserted, but some placeholders
 
 ## Final Demo
