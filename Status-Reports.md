@@ -1,6 +1,6 @@
 ## Report 02 (02/02/2019 - 02/08/2019)
 
-![Status Report 02](https://static2.cbrimages.com/wordpress/wp-content/uploads/2018/10/Tobey-Maguire-Peter-Parker-pizza-Spider-Man.jpg)
+![Status Report 02](https://github.com/musitive/Revengeance/blob/master/Screen%20Shot%202019-02-09%20at%204.49.43%20PM.png)
 
 ## Report 01 (01/26/2019 - 02/01/2019)
 
