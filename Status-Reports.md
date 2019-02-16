@@ -1,5 +1,5 @@
 ## Report 03 (02/10/2019 - 02/17/2019)
-![Status Report 03](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjV9a3UrMHgAhWxmeAKHeDBCNEQjRx6BAgBEAU&url=https%3A%2F%2Fwww.cbr.com%2Fspider-man-new-years-eve-pizza-time%2F&psig=AOvVaw3WsGFeYS7aI35AW30h2kRi&ust=1550444140478635)
+![Status Report 03](https://static2.cbrimages.com/wordpress/wp-content/uploads/2018/10/Tobey-Maguire-Peter-Parker-pizza-Spider-Man.jpg)
 
 ## Report 02 (02/02/2019 - 02/09/2019)
 
