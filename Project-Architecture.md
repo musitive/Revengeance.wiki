@@ -1,5 +1,5 @@
 # Project Architecture
-![Project Architecture](https://static2.cbrimages.com/wordpress/wp-content/uploads/2018/10/Tobey-Maguire-Peter-Parker-pizza-Spider-Man.jpg)
+[Architecture Diagram](http://www.lucidchart.com/invitations/accept/5cc0e1a5-5636-4ada-afcc-94bdaf03c26b)
 
 Purpose of Product: Create an enjoyable 2D-platformer game in its entirety.
 
