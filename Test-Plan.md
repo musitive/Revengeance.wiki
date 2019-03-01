@@ -9,3 +9,6 @@ The first way we will assure quality is through a validation of our Project Arch
 * Graphics, Animation, and Sound
 # Testing Schedule
 Since the scope of our game is quite small, the testing schedule is based on the frequency of our version control actions. Testing of the said areas should happen before and after any attempt to merge the code from two separate team members. Due to our team's unfamiliarity with Unity automated testing my take too much time to implement. All testing will be done manually (play the short game) to avoid this conflict.
+# Performance Testing
+# Usability Testing
+# Regression Testing
