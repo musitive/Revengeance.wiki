@@ -12,4 +12,6 @@ Since the scope of our game is quite small, the testing schedule is based on the
 # Performance Testing
 # Usability Testing
 # Regression Testing
+If you change something, make sure nothing breaks
 # Integration Testing
+When you add something, make sure things work still
