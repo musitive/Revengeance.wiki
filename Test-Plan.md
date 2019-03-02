@@ -11,7 +11,6 @@ The first way we will assure quality is through a validation of our Project Arch
 Since the scope of our game is quite small, the testing schedule is based on the frequency of our version control actions. Testing of the said areas should happen before and after any attempt to merge the code from two separate team members. Due to our team's unfamiliarity with Unity automated testing my take too much time to implement. All testing will be done manually (play the short game) to avoid this conflict.
 # Performance Testing
 # Usability Testing
-# Regression Testing
-If you change something, make sure nothing breaks
-# Integration Testing
-When you add something, make sure things work still
+Since all tests will be done by playing the game, 
+# Regression and Integration Testing
+Using the following testing Schedule, we double check that the code written by other members are still usable after each commit. This also makes sure that call code produced properly interacts with the previously existing code that may or may not have been written by other members.
