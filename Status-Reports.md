@@ -1,3 +1,6 @@
+## Report 06 (02/02/2019 - 03/08/2019)
+![Status Report 06](https://i.kym-cdn.com/entries/icons/mobile/000/028/223/hmlspst6qjo11.jpg)
+
 ## Report 05 (02/23/2019 - 03/01/2019)
 ![Status Report 05](https://github.com/musitive/Revengeance/blob/master/Screen%20Shot%202019-03-02%20at%205.23.00%20PM.png)
 
